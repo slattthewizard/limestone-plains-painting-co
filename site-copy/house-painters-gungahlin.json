@@ -1,0 +1,59 @@
+{
+  "slug": "house-painters-gungahlin",
+  "city": "Gungahlin",
+  "metaTitle": "Gungahlin House Painters | Painting Quotes",
+  "metaDescription": "Rendered houses, townhouses and strata blocks in Gungahlin, built from the 1990s. Get written quotes from independent ACT painters: (02) 5550 6147.",
+  "h1": "House Painters in Gungahlin",
+  "heroSub": "Gungahlin is young by Canberra standards, so the jobs are first repaints, render touch-ups and strata committees agreeing on scope.",
+  "introHtml": "<p>Gungahlin is the newest of Canberra's established districts. The National Capital Authority has the town beginning in 1997 and its centre opening in 1998, with building under way from the 1990s. Compared with Woden or Belconnen, nearly everything here is recent, and that changes the questions. You're asking less about peeling timber and old lead paint, and more about what the builder put on the walls, whether it's due for a repaint, and who has to agree before a block gets painted.</p><p>We're a referral service and we don't paint. We pass your details to independent Canberra painters, who quote and contract directly with you. Painters pay us for referrals. You pay us nothing.</p>",
+  "services": [
+    {
+      "title": "Interior painting in Gungahlin",
+      "desc": "Builder-grade paint inside often marks easily, so scuffed hallways and kids' rooms are common first jobs. Newer houses tend to have plainer trims, which can make the cutting-in quicker."
+    },
+    {
+      "title": "Exterior painting in Gungahlin",
+      "desc": "Many houses and townhouses here are rendered or clad in lightweight panels rather than brick veneer, and each needs different prep. Ask the painter what's on your walls and how they'd treat it."
+    },
+    {
+      "title": "Roof painting in Gungahlin",
+      "desc": "Roof painting is a coating job on an existing roof. A roof from the 2000s may not need one yet, so ask whether a recoat is worth doing before you commit, and don't go up to look yourself."
+    },
+    {
+      "title": "Strata and commercial painting in Gungahlin",
+      "desc": "Townhouse groups and apartment blocks around the town centre are common, and an owners corporation usually decides the scope. Ask for common-property quotes broken down by building, level and surface."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "First repaints, render and lightweight cladding",
+      "html": "<p>A lot of Gungahlin's housing is now facing its first repaint. A painter standing in front of yours can tell you whether it's due or whether it'll do another couple of seasons. That's a better question than any general rule about years.</p><p>Render is the surface to ask about. Hairline cracks around windows and where different materials meet are common enough that you should expect to see a few. A painter can fill and paint a hairline crack. A crack that keeps opening, steps across the wall or shows water staining is a builder's question, not a painting one. Ask each painter to write down which cracks their quote covers.</p><p>Render and cladding also take a lot of sun. Bureau of Meteorology records for Canberra Airport (1939-2010) count 31.7 days a year at 30 C or above, and Haymes advises against applying paint when it's above 35 C. Painters tend to start early on hot days for that reason.</p>"
+    },
+    {
+      "heading": "Strata: who agrees before a painter starts",
+      "html": "<p>If you own a unit or townhouse in a complex, the outside of the building may be common property, and the owners corporation may decide colours, timing and which painter gets the work. Ask your strata manager first. We can't tell you what your complex's rules say.</p><p>Committee work is a different shape from a house job. Scope is by building, by level and by surface: render, balustrades, trims, doors, letterboxes. High access, meaning scaffold or a lifting platform, is often its own line on a strata quote. Dates matter too, because residents need notice.</p><p>Gungahlin's builds are newer than the 1985 end of WorkSafe ACT's asbestos window. The LEAD Group's before-1997 line is another matter for the earliest builds, so check the build year if you're unsure.</p>"
+    },
+    {
+      "heading": "Quotes for a townhouse, a unit or a whole block",
+      "html": "<p>For a sense of scale on a complex, whatsthedamage.com.au's Canberra commercial guide (December 2026) lists apartment complexes in Gungahlin and Kingston at $38-86 per square metre, GST included. It's a published guide, not a quote. The wider set of figures is on our <a href=\"/house-painting-cost-canberra/\">Canberra painting cost page</a>.</p><p>Ask each painter for an ABN, a public liability certificate of currency, a written quote, and a written contract for anything big. A strata quote should list start and finish dates, prep, coats per surface, the paint product and sheen, access equipment and GST. If two quotes differ by a lot, the cause is usually one of those lines being missing from the cheaper one.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "My Gungahlin townhouse is 20-odd years old. Do I still need to think about lead or asbestos?",
+      "a": "Less than in an older suburb, but check the build year. WorkSafe ACT's window for likely asbestos in homes is 1950 to 1985, which a 1990s-onward build sits outside. The LEAD Group says houses painted before 1997 will almost certainly have lead paint, so one of the earliest Gungahlin houses could be inside that line. If you're unsure of the year, test before sanding."
+    },
+    {
+      "q": "Who approves painting the outside of a unit or townhouse?",
+      "a": "Often the owners corporation, because the outside may be common property. Ask your strata manager before you collect quotes. The rules for your complex are theirs to explain, not ours."
+    },
+    {
+      "q": "Can render be repainted over cracks?",
+      "a": "A painter can fill hairline cracks before painting. A crack that keeps widening or shows water staining points to something behind the render, and that's a builder's call. Ask each painter what they'd do about the cracks and have it written into the quote."
+    },
+    {
+      "q": "What should a strata painting quote list?",
+      "a": "Each building or elevation separately, the surfaces (render, trims, doors, balustrades), prep as its own lines, coats for each surface, the paint product and sheen, access equipment, start and finish dates, and GST. Payment stages should be written down too."
+    }
+  ]
+}

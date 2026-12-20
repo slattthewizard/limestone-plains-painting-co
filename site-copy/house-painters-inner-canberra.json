@@ -1,0 +1,59 @@
+{
+  "slug": "house-painters-inner-canberra",
+  "city": "Inner North & Inner South",
+  "metaTitle": "Inner Canberra House Painters | Painting Quotes",
+  "metaDescription": "Garden-city cottages, timber windows, heritage precincts and strata blocks in Reid, Forrest, Kingston and more. Painting quotes: (02) 5550 6147.",
+  "h1": "House Painters in Inner North and Inner South Canberra",
+  "heroSub": "The oldest suburbs carry the oldest paint, and some sit in heritage precincts. Check before you change a colour.",
+  "introHtml": "<p>Ainslie, Reid, Braddon, Turner and O'Connor to the north. Forrest, Griffith, Kingston, Red Hill, Yarralumla and Deakin to the south. These are Canberra's oldest suburbs, laid out on the garden-city plan. By Wikipedia's account of government housing, Ainslie was where lower-paid officials were housed in the 1920s and Forrest where the better-paid ones were. Four blocks of flats followed at Griffith, Braddon and Ainslie in 1948-52.</p><p>We're a referral service. We don't paint, and we hold no licence. We pass your details to independent Canberra painters, who quote and contract directly with you.</p>",
+  "services": [
+    {
+      "title": "Interior painting in the Inner North and South",
+      "desc": "Older cottages mean more trim per room: skirtings, cornices, doors and timber windows. Trim is slow work, so ask for it priced per item or per metre and compare it line by line."
+    },
+    {
+      "title": "Exterior painting in the Inner North and South",
+      "desc": "Exterior work on an older cottage starts with a question about heritage status, then about the paint underneath. Don't settle on a colour or a face-brick plan until both are answered."
+    },
+    {
+      "title": "Roof painting in the Inner North and South",
+      "desc": "Roof painting is coating an existing roof, nothing more. On older roofs, an assessor should look first if the sheeting might be asbestos cement, and you shouldn't climb up yourself."
+    },
+    {
+      "title": "Strata and commercial painting in the Inner North and South",
+      "desc": "Apartment blocks and townhouses in suburbs like Kingston and Braddon are run by owners corporations. If the building is also in a heritage precinct, there may be another step before painting."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Garden-city cottages and what's under the paint",
+      "html": "<p>A house from the 1920s to 50s has probably been painted many times, and the oldest coats are the ones to worry about. LeadSmart says lead paint was used in most homes built before 1970. Dulux says to test before work starts and to avoid dry sanding, dry scraping and sandblasting. LeadSmart adds that open-flame torches create lead fumes and that you shouldn't burn painted wood.</p><p>Timber windows deserve a second look. Old sashes and frames take a lot of coats, and layers of cracked paint can hide rot or stuck joints. Ask any painter whether they'd treat a bad frame as a painting job or something a carpenter should see first.</p><p>Many of these houses were also altered. Say you own a 1930s cottage in Ainslie with a 1960s rear extension. The original part could carry lead paint, and the extension is inside WorkSafe ACT's 1950-1985 window for likely asbestos. Each part has its own test, and a licensed asbestos assessor should check any eaves or sheeting you're unsure of.</p>"
+    },
+    {
+      "heading": "Heritage precincts: check before changing colours",
+      "html": "<p>The ACT Government lists housing precincts with their own Heritage Statement templates, including Braddon, Forrest, Kingston and Griffith, Redhill and Reid, along with Barton. Under the Heritage Act 2004 the ACT Heritage Council makes sure changes to heritage places don't reduce their heritage value, and penalties apply for unapproved works that do. See the government's page on <a href=\"https://www.act.gov.au/environment/heritage/apply-for-heritage-approvals-and-permits/development-at-heritage-sites\">development at heritage sites</a>.</p><p>Here's where we stop. That page's list of works that can affect a heritage place doesn't mention painting or colours either way, so we won't guess whether repainting needs approval. If your home is on the ACT Heritage Register or in a heritage precinct, check with ACT Heritage (13 22 81) before changing colours or painting face brick.</p><p>The Heritage Advisory Service (02 6295 3311) gives preliminary advice, though it says that advice isn't formal approval. Some precincts on that list, such as Alt Crescent, Corroboree and Tocumwal, aren't named after a suburb, so check your own block rather than assuming.</p>"
+    },
+    {
+      "heading": "Quotes for cottages and strata blocks",
+      "html": "<p>For an apartment, whatsthedamage.com.au's Canberra guide (December 2026) puts a whole-interior repaint of a two-bedroom unit at $2,500-6,500 including GST. That's a published guide, not a quote from us or any painter. More figures are on our <a href=\"/house-painting-cost-canberra/\">Canberra painting cost page</a>.</p><p>If approval is needed, it can affect when a painter can start. The ACT page puts its heritage assessment tiers at 5 to 40 working days for single residential blocks on the register. So ask the painter what they need from you, and what dates they'd put in writing.</p><p>Ask every painter for an ABN, a public liability certificate of currency and a written quote. For bigger jobs, ask for a written contract. As of December 2026, painting isn't a licensed construction occupation in the ACT. The ACT Government is considering licensing more trades, painting among them, with no change expected before 2027.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is my Reid or Forrest house in a heritage precinct?",
+      "a": "Both suburbs have a housing precinct on the ACT Government's list of precincts with Heritage Statement templates, but whether your block is covered is for ACT Heritage to confirm, not us. The Heritage Advisory Service on (02) 6295 3311 gives preliminary advice. It isn't formal approval."
+    },
+    {
+      "q": "Can I paint face brick on an inner-suburb house?",
+      "a": "If the home is on the ACT Heritage Register or in a heritage precinct, check with ACT Heritage before painting face brick. Even where it's allowed, it's a hard change to reverse, so ask a painter what they'd recommend."
+    },
+    {
+      "q": "Who decides when my Kingston or Braddon apartment block is repainted?",
+      "a": "Usually the owners corporation, which may also set colours and timing. Your strata manager can tell you what the process is. We can't, because it depends on your building's rules."
+    },
+    {
+      "q": "Why do quotes vary so much between similar-looking cottages?",
+      "a": "Prep, trim and access are the usual reasons. The whatsthedamage.com.au guide lists cracks, peeling paint and mould, trims, height, paint grade and occupancy as price drivers. A quote that lists windows, doors, prep and coats can be compared line by line. One that doesn't, can't."
+    }
+  ]
+}

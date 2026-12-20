@@ -1,0 +1,146 @@
+{
+  "metaTitle": "House Painters Canberra | Limestone Plains Painting Co",
+  "metaDescription": "Compare written quotes from independent house painters in Canberra. Interior, exterior and roof painting across the ACT. Get quotes or ring (02) 5550 6147.",
+  "heroH1": "Find House Painters in Canberra and Compare Written Quotes",
+  "heroSub": "Tell us about the job and we'll pass your details to independent Canberra painters, who quote you directly. Painters pay us for referrals. You pay us nothing.",
+  "introKicker": "Painters in Canberra",
+  "introHeading": "Planning a paint job in Canberra? Start with two or three comparable quotes",
+  "tilesHeading": "What are you trying to sort out?",
+  "tiles": [
+    {
+      "img": "tile-1",
+      "label": "Peeling paint on eaves and fascias",
+      "href": "/blog/painting-eaves/",
+      "alt": "Badly peeling paint on timber eaves and fascia seen from below, with gum trees and hills behind"
+    },
+    {
+      "img": "tile-2",
+      "label": "Working out what a repaint should cost",
+      "href": "/house-painting-cost-canberra/",
+      "alt": "A paintbrush resting on an open white paint tin beside a freshly painted pale wall and window"
+    },
+    {
+      "img": "tile-3",
+      "label": "Old window paint: test for lead first",
+      "href": "/blog/lead-paint-testing/",
+      "alt": "An old timber window frame with cracked, chalky paint beside brick"
+    },
+    {
+      "img": "tile-4",
+      "label": "Comparing painting quotes",
+      "href": "/blog/painting-quote/",
+      "alt": "A paint tin, roller and colour swatch cards on a windowsill looking out over Canberra houses"
+    },
+    {
+      "img": "service-1",
+      "label": "Repainting inside the house",
+      "href": "/interior-painting-canberra/",
+      "alt": "A bright, freshly painted hallway and living room with a roller on a pole"
+    },
+    {
+      "img": "service-2",
+      "label": "Painting a brick veneer house",
+      "href": "/blog/painting-brick-house/",
+      "alt": "A 1970s brick veneer house with freshly painted cream eaves and fascias and a ladder against the wall"
+    },
+    {
+      "img": "service-3",
+      "label": "Painting or coating a roof",
+      "href": "/roof-painting-canberra/",
+      "alt": "A grey concrete tile roof on a brick house among gum trees"
+    },
+    {
+      "img": "service-4",
+      "label": "Townhouse and strata complexes",
+      "href": "/commercial-painting-canberra/",
+      "alt": "A rendered townhouse and apartment complex freshly painted light grey"
+    }
+  ],
+  "serviceCards": [
+    {
+      "title": "Interior House Painting",
+      "desc": "Walls, ceilings, doors and trim in houses, units and townhouses. whatsthedamage.com.au's Canberra guide puts a whole 3-bedroom interior at $4,000-9,500 and a 2-bedroom unit at $2,500-6,500, GST included. Doors, trim and high ceilings are slow work, so a good quote lists them.",
+      "href": "/interior-painting-canberra/"
+    },
+    {
+      "title": "Exterior House Painting",
+      "desc": "Walls, eaves, fascias, window frames and weatherboard. The same guide gives $4,000-10,000 for a single-storey exterior and $7,500-18,000 for two storeys. If the house was built or refurbished between 1950 and 1985, the asbestos question comes before any sanding.",
+      "href": "/exterior-painting-canberra/"
+    },
+    {
+      "title": "Roof Painting",
+      "desc": "Painting and coating of tile and metal roofs, nothing more. whatsthedamage.com.au puts coating a single-storey roof at $2,750-6,600. Leaks, broken tiles and re-roofing belong to other trades.",
+      "href": "/roof-painting-canberra/"
+    },
+    {
+      "title": "Commercial & Strata Painting",
+      "desc": "For owners corporations, strata managers and landlords. One Canberra guide gives $38-86 per square metre for commercial exteriors and $19-44 for interiors. Check early whether your owners corporation needs to approve colours or timing.",
+      "href": "/commercial-painting-canberra/"
+    }
+  ],
+  "whyUs": [
+    {
+      "title": "Painters pay us, you don't",
+      "desc": "Painters pay us for referrals. You pay us nothing, and the price you agree is between you and the painter."
+    },
+    {
+      "title": "Written quotes you can line up",
+      "desc": "Ask every painter to list the same rooms or walls, prep, coats, paint product and GST. Quotes that match are quotes you can compare."
+    },
+    {
+      "title": "Canberra and the ACT only",
+      "desc": "We refer jobs in ACT districts and nowhere else, so the housing, the frosts and the heritage rules on these pages are all local."
+    },
+    {
+      "title": "You deal with the painter directly",
+      "desc": "The painter who quotes is the one you contract with. We don't paint, set prices or run jobs."
+    }
+  ],
+  "processSteps": [
+    {
+      "step": "1",
+      "title": "Tell us about the job",
+      "desc": "Use the form to say what needs painting, your suburb and roughly when you'd like it done. Mention the age of the house, because it affects the prep."
+    },
+    {
+      "step": "2",
+      "title": "We pass your details on",
+      "desc": "We send the job to independent painters in your part of the ACT. Painters who want it get in touch with you directly."
+    },
+    {
+      "step": "3",
+      "title": "Compare the quotes",
+      "desc": "Ask for each quote in writing, check the ABN and insurance, and choose the painter yourself. There's no obligation to us."
+    }
+  ],
+  "whyHeading": "How this site works for you",
+  "aboutBlurb": "Limestone Plains Painting Co is a referral advertising site for Canberra homeowners, landlords and strata committees planning a paint job. We don't paint, we employ no painters and we hold no licence. You tell us about the job, and we pass your details to independent painters in the ACT, who quote and contract directly with you. Painters pay us for referrals. You pay us nothing, and the price you agree is between you and the painter. Because this is advertising, nothing here recommends one painter over another, so check the ABN, the insurance and the written quote yourself. Limestone Plains was the early name for the Canberra area.",
+  "areaBlurb": "We refer jobs in the ACT only: Belconnen, Gungahlin, Tuggeranong, Woden and Weston Creek, and the Inner North and Inner South. The housing differs a lot between them, from 1920s cottages in the oldest suburbs to townhouses built in Gungahlin from the 1990s. Older homes raise lead and asbestos questions that newer ones mostly don't, and heritage precincts add their own checks. Each district page covers what its housing means for a paint job.",
+  "contactBlurb": "Tell us about the job, your suburb and roughly when you'd like it done, and we'll pass your details to painters in the ACT. Ring (02) 5550 6147 or use the form below. It costs you nothing.",
+  "faq": [
+    {
+      "q": "How much does it cost to paint a house in Canberra?",
+      "a": "It depends on the size of the house, the number of storeys and how much prep the surfaces need. These are published figures, not quotes from us or from any painter. whatsthedamage.com.au's Canberra guide (updated December 2026, GST included) gives $4,000-9,500 for the whole interior of a 3-bedroom house and $4,500-12,000 for a 4-bedroom. For the outside it gives $4,000-10,000 for a single-storey house, $7,500-18,000 for two storeys and $9,000-24,000 for timber weatherboard with full prep. Coating a single-storey roof is $2,750-6,600. The guide says cracks, peeling paint, mould, height and trim all push a price up, and its own table and FAQ don't quite agree on exteriors, so treat the ranges as rough. Your painter will quote your actual house."
+    },
+    {
+      "q": "Do painters need a licence in the ACT?",
+      "a": "As of December 2026, painting isn't a licensed construction occupation in the ACT. The ACT Government is considering licensing more trades, painting among them, with no change expected before 2027. That doesn't mean you should skip the checks. Ask any painter for an ABN, a public liability insurance certificate of currency and a written quote, and for bigger jobs a written contract. Work beyond painting, such as structural repairs, may need a licensed builder, and WorkSafe ACT says asbestos removal needs a licensed removalist. We're an advertising site and don't vouch for any painter, so do these checks yourself before you agree to anything."
+    },
+    {
+      "q": "How does this work, and what does it cost me?",
+      "a": "You fill in the form with the job, your suburb and roughly when you'd like it done. We pass those details to independent painters in the ACT who may take the job, and they quote and contract directly with you. Painters pay us for referrals. You pay us nothing. We're a referral service, not a painting company: we don't paint, set prices, hold a licence or manage jobs, and we can't promise a start date or a particular number of quotes."
+    },
+    {
+      "q": "What should a written painting quote list?",
+      "a": "Ask for each room or outside wall listed separately, with doors, frames and trim counted or marked as included. Prep should be its own lines: filling, sanding, washing, spot priming, treating mould or flaking paint. The quote should state the coats for each surface, including primer, and name the paint product, grade and sheen. Look for scaffold or towers as a separate line on two-storey work, plus floor and furniture protection, clean-up, start and finish dates, GST and payment stages. Give every painter the same scope and the quotes will be easy to compare."
+    },
+    {
+      "q": "When is the best time to paint the outside of a house in Canberra?",
+      "a": "whatsthedamage.com.au suggests late spring and autumn, and avoiding exterior work in the cold winter months. Canberra's weather backs that up. Bureau of Meteorology figures for Canberra Airport (1939-2010 averages) show 59.1 days a year with a minimum of 0 C or lower, and a July average minimum of about -0.1 C. Most exterior paints need about 10 C or more, some products go down to 5 C, so check the tin. Dew or rain while the paint dries can damage it, which is why painters often start earlier in the day."
+    },
+    {
+      "q": "My house is old. Should I worry about lead or asbestos?",
+      "a": "Possibly. The NSW Government's LeadSmart guidance and Dulux both say lead paint was used in most Australian homes built before 1970. If the paint is sound, leave it alone or paint over it. Have it tested before anyone sands or scrapes: The LEAD Group's lab kits start from about $66 a sample on its 2022 price list. Never dry sand, dry scrape, sandblast, high-pressure wash or burn off old paint. For asbestos, WorkSafe ACT says residential buildings built or refurbished between 1950 and 1985 are likely to contain asbestos containing material, including fibro sheeting. Have suspect eaves or fibro checked by a licensed asbestos assessor before any prep, and tell every painter how old the house is."
+    }
+  ]
+}

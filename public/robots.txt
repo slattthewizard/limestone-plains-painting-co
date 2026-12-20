@@ -1,0 +1,6 @@
+# Limestone Plains Painting Co — robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://limestoneplainspainting.com/sitemap-index.xml

@@ -1,0 +1,59 @@
+{
+  "slug": "house-painters-woden-weston-creek",
+  "city": "Woden & Weston Creek",
+  "metaTitle": "Woden & Weston Creek House Painters | Quotes",
+  "metaDescription": "Mid-century brick and weatherboard homes in Woden and Weston Creek, many from before 1970. Test for lead first. Painting quotes: (02) 5550 6147.",
+  "h1": "House Painters in Woden and Weston Creek",
+  "heroSub": "Mid-century suburban houses, with mature gardens and paint that's been through several coats. Test before you sand.",
+  "introHtml": "<p>Woden-Weston Creek was the first of the valley new towns on the National Capital Authority's list, begun in 1961, with the Woden town centre opening in 1971. So the houses around Hughes, Curtin, Farrer, Duffy and Stirling are Canberra's mid-century housing: brick and weatherboard, mature trees, and many built before 1970. They're often repainted ahead of a sale or a renovation, and that's when the questions about old paint turn up.</p><p>We don't paint. We're an advertising service that passes your details to independent Canberra painters. They quote and contract directly with you, and they pay us for referrals.</p>",
+  "services": [
+    {
+      "title": "Interior painting in Woden and Weston Creek",
+      "desc": "In a 1960s house the paint itself may contain lead, so test before sanding anything. Ceilings and cornices raise a separate asbestos question, covered below."
+    },
+    {
+      "title": "Exterior painting in Woden and Weston Creek",
+      "desc": "Brick walls with timber windows, and weatherboard on some houses. The cost guide prices full timber weatherboard prep on its own line because of the work involved."
+    },
+    {
+      "title": "Roof painting in Woden and Weston Creek",
+      "desc": "Coating a roof on a house of this age starts with a question about the roof material. If any sheeting might be asbestos cement, a licensed asbestos assessor comes before any washing or coating, and the painter handles the access."
+    },
+    {
+      "title": "Strata and commercial painting in Woden and Weston Creek",
+      "desc": "Woden's town centre opened in 1971, and the area has offices and apartment blocks as well as houses. Building managers and strata committees can ask for quotes by building, with access equipment itemised."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A house built before 1970, and the paint on it",
+      "html": "<p>Both the NSW Government's LeadSmart guidance and Dulux say that most Australian homes built before 1970 were painted with paint containing lead. A good many Woden and Weston Creek houses predate that. The LEAD Group puts the line later still, at 1997, for houses that will almost certainly have lead paint.</p><p>Say you're getting a 1965 weatherboard in Hughes ready to sell, and a building inspection has flagged flaking paint on the windows. Before anyone picks up sandpaper, get the paint tested. Dulux says shop kits may not give a true or reliable reading and that accurate testing is by a qualified laboratory, using samples taken by a qualified contractor.</p><p>Then the method matters. Dulux says don't dry sand or dry scrape, don't sandblast or high-pressure wash, and don't use heat guns or open flame. Wet sanding or chemical stripping are the accepted ways. Clean-up needs a HEPA vacuum, not a broom or household vacuum. Keep pregnant women and young children well away while work is going on.</p>"
+    },
+    {
+      "heading": "Mr Fluffy, fibro and the ceilings question",
+      "html": "<p>WorkSafe ACT says a home built or refurbished between 1950 and 1985 is likely to contain asbestos, which takes in most of Woden-Weston Creek's early housing. That's separate from lead. It matters for eaves, fibro sheeting and textured finishes.</p><p>The ACT Government also has a history to deal with. Mr Fluffy installed loose-fill asbestos insulation in more than a thousand Canberra houses in the 1960s and 1970s, pumped into roof spaces. A removal program ran from 1988 to 1993 and left material in wall cavities, subfloors and behind cornices, according to its <a href=\"https://www.act.gov.au/housing-planning-and-property/staying-healthy-in-your-home/houses-with-mr-fluffy-asbestos\">Mr Fluffy information page</a>.</p><p>So cornice and ceiling work in a 1960s or 70s house is an asbestos question before it's a painting one. Raise it with whoever quotes, tell them what you know about the house's history, and let a licensed asbestos assessor answer it. A painter shouldn't be answering it, and neither can we. If you have concerns, the ACT Government says to call a licensed asbestos assessor and register with the Loose Fill Asbestos Coordination Team through Access Canberra on 13 22 81.</p>"
+    },
+    {
+      "heading": "Quotes before a sale or a renovation",
+      "html": "<p>One Canberra cost guide, whatsthedamage.com.au (December 2026), puts exterior painting of a timber weatherboard house at $9,000-24,000 including GST, with full timber prep. That's a published guide, not a quote from us or any painter. Other figures are on our <a href=\"/house-painting-cost-canberra/\">Canberra painting cost page</a>.</p><p>On an older house, prep is where quotes diverge. Ask each painter how they'd handle old paint: whether they'd want it tested first, what methods they'd use, how they'd contain and clean up. Ask for prep to be listed on its own lines, with start and finish dates in writing. If you're selling, those dates matter. We can't promise any painter's availability.</p><p>As usual, ask for an ABN, a public liability certificate of currency and a written quote, plus a written contract for bigger jobs.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "My Weston Creek house was built in the 1970s. Is the paint likely to have lead?",
+      "a": "LeadSmart says lead paint was used in most homes built before 1970, so a 1970s house may fall just outside that. The LEAD Group says a house painted before 1997 will almost certainly have lead in it, and a 1970s house falls inside that line. Test before sanding or scraping."
+    },
+    {
+      "q": "What order should things happen in before I sell an older Woden house?",
+      "a": "Test the paint for lead and have any suspect eaves or fibro checked by a licensed asbestos assessor first. Then ask painters to quote, giving them the results. Prep and start dates go in writing. Leave the colour choices until the quotes are in."
+    },
+    {
+      "q": "Can I paint over old paint without removing it?",
+      "a": "LeadSmart says if the paint's in good condition, leave it alone or paint over it, and Dulux says covering sound lead paint with fresh paint is an acceptable solution. Flaking or peeling paint is different: that needs prep, and the method matters."
+    },
+    {
+      "q": "How do I tell whether a painter knows how to work with lead paint?",
+      "a": "Ask how they'd prep: wet methods, no dry sanding, no heat guns or open flames, plastic sheeting and tape around the work area, HEPA clean-up, waste sealed in heavy-duty plastic. LeadSmart recommends hiring someone trained in safe lead paint work practices. We can't vouch for any painter's training, so ask."
+    }
+  ]
+}
